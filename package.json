@@ -1,0 +1,24 @@
+{
+    "name": "@ayblaq/promise-indexdb",
+    "version": "1.0.0",
+    "publishConfig": {
+        "access": "public"
+    },
+    "description": "A simple indexedDb library to create table, add, delete and update data.",
+    "main": "./src/index.js",
+    "scripts": {
+        "minify": "browserify ./src/index.js -o ./dist/indexeddb.min.js --standalone=testModel"
+    },
+    "author": "Ayobami Adewale",
+    "license": "MIT",
+    "keywords": [
+        "db",
+        "indexed-db",
+        "promise",
+        "npm",
+        "package"
+    ],
+    "directories": {
+        "example": "examples"
+    }
+}
